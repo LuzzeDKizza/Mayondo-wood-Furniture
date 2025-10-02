@@ -1,0 +1,254 @@
+/* GENERAL RESET (removes default browser margins/padding) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif; /* Global font */
+}
+
+body {
+  background: #f7f7f7; /* Light gray background */
+  color: #333; /* Dark text */
+}
+
+/* ==========================
+   MAIN NAVIGATION BAR
+   ========================== */
+.navbar {
+  display: flex; /* Places items in a row */
+  justify-content: space-between; /* Space between items */
+  align-items: center; /* Vertically center items */
+  background: white; /* White background */
+  padding: 10px 20px; /* Space inside */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Light shadow */
+  position: sticky; /* Sticks to top when scrolling */
+  top: 0;
+  z-index: 100; /* Keeps it above content */
+}
+
+/* About Us link style like icons */
+.navbar .about-link {
+  text-decoration: none;       /* remove underline by default */
+  font-weight: bold;
+  color: #201703;              /* same as icons */
+  font-size: 18px;
+  margin-left: 20px;
+  transition: transform 0.2s ease, color 0.2s ease; /* same as icons */
+}
+
+/* Hover effect like icons */
+.navbar .about-link:hover {
+  transform: scale(1.2);       /* slightly grow */
+  color: #0a4c0a;              /* darker green */
+}
+
+/* Click / press effect */
+.navbar .about-link:active {
+  transform: scale(1.1);       /* slightly smaller than hover */
+  color: #063507;              /* slightly darker green */
+}
+
+
+
+/* Search bar size reduction */
+.navbar input[type="text"] {
+  flex: 1;
+  max-width: 250px; /* reduce length */
+  margin: 0 15px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #05400e;
+}
+
+/* Hamburger menu button (☰) */
+.hamburger {
+  background: none;
+  border: none;
+  font-size: 28px;
+  color: #201703;    
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.2s ease;  
+}
+
+/* Hover effect */
+.hamburger:hover {
+  transform: scale(1.2);  
+  color: #0a4c0a;         
+}
+
+/* Click / press effect */
+.hamburger:active {
+  transform: scale(1.1); /* slightly smaller than hover */
+  color: #063507;         /* optional darker color on press */
+}
+
+
+/* Logo text style */
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+  color: #004d00; /* Dark green */
+}
+
+/* Search input field */
+.navbar input {
+  width: 50%; /* Takes 50% of navbar width */
+  padding: 6px 10px; /* Inner padding */
+  border: 1px solid #ccc; /* Light border */
+  border-radius: 4px; /* Rounded corners */
+}
+
+/* Right side icons container */
+.icons {
+  display: flex;
+  gap: 15px; /* space between buttons */
+  align-items: center;
+}
+
+/* Buttons holding the icons */
+.icons .icon-btn {
+  background: none;    /* remove default button styling */
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+}
+
+/* Make the icons bigger */
+.icons i {
+  font-size: 28px;   /* change this value to resize icons */
+  color: #201703;    /* same green as logo */
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+/* Hover effect */
+.icons i:hover {
+  transform: scale(1.2);  /* grow slightly */
+  color: #0a4c0a;         /* darker green */
+}
+
+/* ==========================
+   CATEGORY NAVIGATION BAR
+   ========================== */
+.category-nav {
+  background: #004d00; /* Dark green */
+  display: flex;
+  justify-content: center; /* Center items */
+  padding: 10px;
+  gap: 20px; /* Space between links */
+}
+
+.category-nav a {
+  color: white; /* White text */
+  text-decoration: none; /* Remove underline */
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.category-nav a:hover {
+  text-decoration: underline; /* Hover effect */
+}
+
+/* ==========================
+   PRODUCT GRID
+   ========================== */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 4 columns */
+  grid-template-rows: repeat(4, auto); /* 4 columns */
+  gap: 20px;
+  padding: 20px;
+}
+
+/* ==========================
+   PRODUCT CARD
+   ========================== */
+.product-card {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1); /* Card shadow */
+}
+
+.product-card img {
+  width: 100%; /* Image fills container */
+  border-radius: 6px;
+}
+
+.product-details {
+  margin-top: 10px;
+}
+
+/* Small label (new arrival, best seller, etc.) */
+.new-arrival {
+  background: rgb(133, 105, 54);
+  color: white;
+  display: inline-block;
+  padding: 3px 8px;
+  font-size: 12px;
+  border-radius: 4px;
+  margin-bottom: 6px;
+}
+
+.product-title {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 6px 0;
+}
+
+/* Prices */
+.price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #004d00; /* Green for price */
+}
+
+.old-price {
+  text-decoration: line-through; /* Crossed out */
+  color: #777;
+  font-size: 14px;
+  margin-left: 8px;
+}
+
+.discount {
+  color: orange;
+  font-size: 14px;
+  margin-left: 8px;
+}
+
+/* Shipping info */
+.shipping {
+  font-size: 13px;
+  color: #555;
+  margin: 6px 0;
+}
+
+/* Ratings (stars + text) */
+.ratings {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  margin: 6px 0;
+}
+
+.ratings span {
+  color: gold; /* Star color */
+  margin-right: 2px;
+}
+
+/* Add to cart button */
+.btn-add {
+  background: rgb(68, 47, 7);
+  border: none;
+  width: 100%;
+  padding: 12px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.btn-add:hover {
+  background: rgb(145, 83, 9); /* Darker orange on hover */
+}
